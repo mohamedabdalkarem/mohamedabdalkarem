@@ -19,17 +19,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mohamedabdalkarem&show_icons=true&theme=github_dark&hide_border=true&bg_color=060810&title_color=3b82f6&icon_color=3b82f6&text_color=64748b&ring_color=1e3a8a" height="155" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamedabdalkarem&theme=dark&hide_border=true&background=060810&ring=3b82f6&fire=60a5fa&currStreakLabel=3b82f6&sideNums=64748b&sideLabels=334155&dates=334155" height="155" />
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
