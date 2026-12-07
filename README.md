@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./hero.svg" width="100%" alt="Hero" />
@@ -5,7 +6,6 @@
 </div>
 
 <br/>
-
 
 <div align="center">
 
@@ -20,8 +20,8 @@
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB) ![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=E38C28) ![Bash](https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnubash&logoColor=4EAA25) |
 | **Big Data** | ![Spark](https://img.shields.io/badge/Apache_Spark-0d1117?style=for-the-badge&logo=apachespark&logoColor=E25A1C) ![Hadoop](https://img.shields.io/badge/Hadoop-0d1117?style=for-the-badge&logo=apachehadoop&logoColor=FBBF24) ![Hive](https://img.shields.io/badge/Hive-0d1117?style=for-the-badge&logo=apachehive&logoColor=FDEE21) ![Kafka](https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=ffffff) |
 | **DevOps** | ![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032) ![CI/CD](https://img.shields.io/badge/CI%2FCD-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0d1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5) |
-| **Data Engineering** | ![ETL](https://img.shields.io/badge/ETL-ETL--ELT-0d1117?style=for-the-badge) ![Data Warehouse](https://img.shields.io/badge/Data-Warehouse-0d1117?style=for-the-badge) ![Airflow](https://img.shields.io/badge/Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=017CEE) ![dbt](https://img.shields.io/badge/dbt-0d1117?style=for-the-badge&logo=dbt&logoColor=FF694B) |
-| **Data Lakehouse** | ![Nessie](https://img.shields.io/badge/Project-Nessie-0d1117?style=for-the-badge&v=2) ![Iceberg](https://img.shields.io/badge/Apache-Iceberg-0d1117?style=for-the-badge&v=2) ![Dremio](https://img.shields.io/badge/Platform-Dremio-0d1117?style=for-the-badge&v=2) |
+| **Data Engineering** | <img src="./etl.svg" alt="ETL" height="28"/> ![Data Warehouse](https://img.shields.io/badge/Data-Warehouse-0d1117?style=for-the-badge) ![Airflow](https://img.shields.io/badge/Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=017CEE) ![dbt](https://img.shields.io/badge/dbt-0d1117?style=for-the-badge&logo=dbt&logoColor=FF694B) |
+| **Data Lakehouse** | ![Nessie](https://img.shields.io/badge/Project-Nessie-0d1117?style=for-the-badge) ![Iceberg](https://img.shields.io/badge/Apache-Iceberg-0d1117?style=for-the-badge) ![Dremio](https://img.shields.io/badge/Platform-Dremio-0d1117?style=for-the-badge) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=4479A1) ![HBase](https://img.shields.io/badge/HBase-0d1117?style=for-the-badge&logo=apache&logoColor=DC382D) ![Cassandra](https://img.shields.io/badge/Cassandra-0d1117?style=for-the-badge&logo=apachecassandra&logoColor=1287B1) ![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=DC382D) |
 | **Cloud** | ![Snowflake](https://img.shields.io/badge/Snowflake-0d1117?style=for-the-badge&logo=snowflake&logoColor=29B5E8) ![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonaws&logoColor=FF9900) |
 
